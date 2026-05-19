@@ -14,9 +14,16 @@ from patchright.async_api import async_playwright
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 COOKIE_JAR_PATH = PROJECT_ROOT / "captures" / "web" / "akamai_cookies.json"
 
+# Realistic browse flow: home → search → category → product → clearance landing.
+# Akamai builds session trust by observing multi-page behavior with sensor.js
+# events between navigations. More hops + interaction = higher trust score.
 WARMUP_URLS = [
     "https://www.homedepot.com/",
-    "https://www.homedepot.com/b/Special-Values/N-5yc1vZc1pi",
+    "https://www.homedepot.com/c/SF_DepartmentLists",
+    "https://www.homedepot.com/b/Tools/N-5yc1vZc1xy",
+    "https://www.homedepot.com/b/Lumber-Composites/N-5yc1vZbqpg",
+    "https://www.homedepot.com/p/305418731",
+    "https://www.homedepot.com/b/Special-Buys/N-5yc1vZ1z11ao3",
 ]
 
 # Akamai/HD cookies worth keeping; ignore tracking junk.
@@ -47,9 +54,22 @@ async def _warm() -> WarmedSession:
         )
         page = await context.new_page()
         for url in WARMUP_URLS:
-            await page.goto(url, wait_until="domcontentloaded", timeout=60_000)
-            # let sensor.js execute and akamai post back
-            await page.wait_for_timeout(6_000)
+            try:
+                await page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+            except Exception:
+                continue
+            # Let sensor.js fire, then do a couple of human-ish interactions
+            # so Akamai records mouse + scroll events.
+            await page.wait_for_timeout(2_500)
+            try:
+                await page.mouse.move(400, 300)
+                await page.mouse.move(800, 500, steps=8)
+                await page.mouse.wheel(0, 600)
+                await page.wait_for_timeout(800)
+                await page.mouse.wheel(0, 1200)
+            except Exception:
+                pass
+            await page.wait_for_timeout(2_500)
         cookies = await context.cookies()
         ua = await page.evaluate("() => navigator.userAgent")
         await browser.close()
