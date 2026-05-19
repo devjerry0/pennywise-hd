@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local config and data
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+
+# Editor
+.idea/
+.vscode/
+.DS_Store
+
+# Captures — local-only operational state
+# captures/research/  = cloned scraper repos
+# captures/mobile/    = HTTP Toolkit dumps with device-identifying headers
+# captures/scans/     = scan output snapshots (local pricing data)
+# akamai_cookies.json = browser session cookies — SECRETS
+captures/research/
+captures/mobile/
+captures/scans/
+captures/web/akamai_cookies.json
+captures/web/clearance_page.html
+captures/web/probe1_searchModel.txt
+captures/web/sample_search_response.json
+captures/web/sample_special_buys.json
+!captures/README.md

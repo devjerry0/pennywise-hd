@@ -1,0 +1,54 @@
+[project]
+name = "penny-hunter"
+version = "0.1.0"
+description = "Home Depot clearance + pricing anomaly crawler"
+readme = "README.md"
+authors = [
+    { name = "Jerry", email = "jerryberryus@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "apscheduler>=3.11.2",
+    "curl-cffi>=0.15.0",
+    "fastapi>=0.136.1",
+    "httpx>=0.28.1",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.1",
+    "python-telegram-bot>=22.7",
+    "sqlmodel>=0.0.38",
+    "structlog>=25.5.0",
+    "uvicorn[standard]>=0.47.0",
+]
+
+[project.scripts]
+penny-hunter = "penny_hunter:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+extend-exclude = ["captures"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.extend-per-file-ignores]
+"src/penny_hunter/api/*.py" = ["B008"]  # FastAPI Depends/Query in defaults is idiomatic
+"src/penny_hunter/hd/queries.py" = ["E501"]  # long GraphQL lines inside string literals
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.1.0",
+    "patchright>=1.59.1",
+    "playwright>=1.60.0",
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.3.0",
+    "ruff>=0.15.13",
+]

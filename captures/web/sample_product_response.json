@@ -1,0 +1,473 @@
+{
+  "data": {
+    "product": {
+      "fulfillment": {
+        "backordered": false,
+        "fulfillmentOptions": [
+          {
+            "type": "pickup",
+            "services": [
+              {
+                "type": "bopis",
+                "locations": [
+                  {
+                    "isAnchor": true,
+                    "inventory": {
+                      "isLimitedQuantity": false,
+                      "isOutOfStock": false,
+                      "isInStock": true,
+                      "quantity": 45,
+                      "isUnavailable": false,
+                      "maxAllowedBopisQty": null,
+                      "minAllowedBopisQty": null,
+                      "__typename": "Inventory"
+                    },
+                    "type": "store",
+                    "storeName": "Middletown",
+                    "locationId": "6843",
+                    "curbsidePickupFlag": true,
+                    "isBuyInStoreCheckNearBy": null,
+                    "distance": null,
+                    "state": "DE",
+                    "storePhone": "(302)376-5063",
+                    "__typename": "Location"
+                  }
+                ],
+                "deliveryTimeline": "tomorrow",
+                "deliveryDates": {
+                  "startDate": "2026-05-19",
+                  "endDate": "2026-05-19",
+                  "__typename": "DeliveryDate"
+                },
+                "deliveryCharge": null,
+                "dynamicEta": null,
+                "hasFreeShipping": false,
+                "freeDeliveryThreshold": null,
+                "totalCharge": null,
+                "__typename": "Service"
+              }
+            ],
+            "fulfillable": true,
+            "__typename": "FulfillmentOption"
+          },
+          {
+            "type": "delivery",
+            "services": [
+              {
+                "type": "express delivery",
+                "locations": [
+                  {
+                    "isAnchor": false,
+                    "inventory": {
+                      "isLimitedQuantity": false,
+                      "isOutOfStock": false,
+                      "isInStock": true,
+                      "quantity": 49,
+                      "isUnavailable": false,
+                      "maxAllowedBopisQty": null,
+                      "minAllowedBopisQty": null,
+                      "__typename": "Inventory"
+                    },
+                    "type": "store",
+                    "storeName": null,
+                    "locationId": "6364",
+                    "curbsidePickupFlag": null,
+                    "isBuyInStoreCheckNearBy": null,
+                    "distance": null,
+                    "state": null,
+                    "storePhone": null,
+                    "__typename": "Location"
+                  }
+                ],
+                "deliveryTimeline": "tomorrow",
+                "deliveryDates": {
+                  "startDate": "2026-05-19",
+                  "endDate": "2026-05-19",
+                  "__typename": "DeliveryDate"
+                },
+                "deliveryCharge": "0.0",
+                "dynamicEta": null,
+                "hasFreeShipping": true,
+                "freeDeliveryThreshold": null,
+                "totalCharge": 0.0,
+                "__typename": "Service"
+              },
+              {
+                "type": "sth",
+                "locations": [
+                  {
+                    "isAnchor": false,
+                    "inventory": {
+                      "isLimitedQuantity": false,
+                      "isOutOfStock": false,
+                      "isInStock": true,
+                      "quantity": 24,
+                      "isUnavailable": false,
+                      "maxAllowedBopisQty": null,
+                      "minAllowedBopisQty": null,
+                      "__typename": "Inventory"
+                    },
+                    "type": "online",
+                    "storeName": null,
+                    "locationId": "8119",
+                    "curbsidePickupFlag": null,
+                    "isBuyInStoreCheckNearBy": null,
+                    "distance": null,
+                    "state": "FL",
+                    "storePhone": null,
+                    "__typename": "Location"
+                  }
+                ],
+                "deliveryTimeline": "later",
+                "deliveryDates": {
+                  "startDate": "2026-05-21",
+                  "endDate": "2026-05-21",
+                  "__typename": "DeliveryDate"
+                },
+                "deliveryCharge": null,
+                "dynamicEta": null,
+                "hasFreeShipping": true,
+                "freeDeliveryThreshold": null,
+                "totalCharge": 0.0,
+                "__typename": "Service"
+              }
+            ],
+            "fulfillable": true,
+            "__typename": "FulfillmentOption"
+          }
+        ],
+        "anchorStoreStatus": true,
+        "anchorStoreStatusType": "ACTIVE",
+        "backorderedShipDate": null,
+        "bossExcludedShipStates": "GU,PR,VI",
+        "sthExcludedShipState": null,
+        "bossExcludedShipState": null,
+        "excludedShipStates": "AK,GU,HI,PR,VI",
+        "seasonStatusEligible": null,
+        "onlineStoreStatus": true,
+        "onlineStoreStatusType": "ACTIVE",
+        "inStoreAssemblyEligible": false,
+        "__typename": "Fulfillment"
+      },
+      "info": {
+        "dotComColorEligible": false,
+        "hidePrice": false,
+        "ecoRebate": false,
+        "quantityLimit": 0,
+        "sskMin": null,
+        "sskMax": null,
+        "unitOfMeasureCoverage": null,
+        "wasMaxPriceRange": null,
+        "wasMinPriceRange": null,
+        "fiscalYear": null,
+        "productDepartment": "25",
+        "classNumber": "3",
+        "forProfessionalUseOnly": false,
+        "globalCustomConfigurator": null,
+        "paintBrand": null,
+        "movingCalculatorEligible": false,
+        "label": null,
+        "prop65Warning": true,
+        "returnable": "90-Day",
+        "recommendationFlags": {
+          "visualNavigation": false,
+          "reqItems": false,
+          "batItems": false,
+          "packages": false,
+          "__typename": "RecommendationFlags"
+        },
+        "replacementOMSID": null,
+        "hasSubscription": false,
+        "minimumOrderQuantity": 0,
+        "projectCalculatorEligible": false,
+        "subClassNumber": "23",
+        "calculatorType": null,
+        "isLiveGoodsProduct": false,
+        "protectionPlanSku": null,
+        "hasServiceAddOns": false,
+        "consultationType": null,
+        "__typename": "Info"
+      },
+      "itemId": "305418731",
+      "dataSources": "catalog",
+      "identifiers": {
+        "canonicalUrl": "/p/DECKMATE-9-x-2-in-Green-Exterior-Self-Starting-Torx-Flat-Head-Wood-Deck-Screws-1-lb-91-Piece-2DMG1/305418731",
+        "brandName": "DECKMATE",
+        "itemId": "305418731",
+        "modelNumber": "2DMG1",
+        "productLabel": "#9\u00a0x 2 in. Green Exterior Self-Starting Torx Flat-Head Wood Deck Screws (1 lb./91-Piece)",
+        "storeSkuNumber": "1003274854",
+        "upcGtin13": "0764666732858",
+        "specialOrderSku": null,
+        "toolRentalSkuNumber": null,
+        "rentalCategory": null,
+        "rentalSubCategory": null,
+        "upc": "764666732858",
+        "productType": "MERCHANDISE",
+        "isSuperSku": true,
+        "parentId": "322115371",
+        "roomVOEnabled": false,
+        "sampleId": null,
+        "__typename": "Identifiers"
+      },
+      "pricing": {
+        "promotion": null,
+        "value": 11.97,
+        "alternatePriceDisplay": false,
+        "alternate": {
+          "bulk": null,
+          "unit": {
+            "caseUnitOfMeasure": null,
+            "unitsOriginalPrice": null,
+            "unitsPerCase": null,
+            "value": null,
+            "__typename": "UnitPricing"
+          },
+          "__typename": "Alternate"
+        },
+        "original": null,
+        "mapAboveOriginalPrice": null,
+        "message": null,
+        "preferredPriceFlag": false,
+        "specialBuy": null,
+        "unitOfMeasure": "each",
+        "__typename": "Pricing"
+      },
+      "seo": {
+        "seoKeywords": null,
+        "seoDescription": "Seal the opening of any glass bottle or complete your diy projects with the help of this durable DECKMATE #20 Star FlatHead Wood Deck Screws. Comes in natural finish.",
+        "__typename": "Seo"
+      },
+      "specificationGroup": [
+        {
+          "specifications": [
+            {
+              "specName": "Drive Style",
+              "specValue": "Torx",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Fastener Color",
+              "specValue": "Green",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Fastener Material",
+              "specValue": "Carbon Steel",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Fastener Plating",
+              "specValue": "Ceramic",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Fastener Type",
+              "specValue": "Wood Deck Screws",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Features",
+              "specValue": "ACQ Rated",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Head Style",
+              "specValue": "Flat Head",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Interior/Exterior",
+              "specValue": "Exterior",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Measurement System",
+              "specValue": "Inches",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Package Quantity",
+              "specValue": "91",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Product Weight (lb.)",
+              "specValue": "1 lb",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Returnable",
+              "specValue": "90-Day",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Thread Style",
+              "specValue": "Coarse Thread",
+              "__typename": "Specification"
+            }
+          ],
+          "specTitle": "Details",
+          "__typename": "SpecificationGroup"
+        },
+        {
+          "specifications": [
+            {
+              "specName": "Manufacturer Warranty",
+              "specValue": "Yes",
+              "__typename": "Specification"
+            }
+          ],
+          "specTitle": "Warranty / Certifications",
+          "__typename": "SpecificationGroup"
+        },
+        {
+          "specifications": [
+            {
+              "specName": "Screw Length",
+              "specValue": "2 in",
+              "__typename": "Specification"
+            },
+            {
+              "specName": "Size",
+              "specValue": "#9",
+              "__typename": "Specification"
+            }
+          ],
+          "specTitle": "Dimensions",
+          "__typename": "SpecificationGroup"
+        }
+      ],
+      "taxonomy": {
+        "breadCrumbs": [
+          {
+            "label": "Hardware",
+            "url": "/b/Hardware/N-5yc1vZc21m",
+            "browseUrl": null,
+            "creativeIconUrl": null,
+            "deselectUrl": null,
+            "dimensionName": "Category",
+            "refinementKey": null,
+            "__typename": "BreadCrumb"
+          },
+          {
+            "label": "Fasteners",
+            "url": "/b/Hardware-Fasteners/N-5yc1vZc255",
+            "browseUrl": null,
+            "creativeIconUrl": null,
+            "deselectUrl": null,
+            "dimensionName": "Category",
+            "refinementKey": null,
+            "__typename": "BreadCrumb"
+          },
+          {
+            "label": "Screws",
+            "url": "/b/Hardware-Fasteners-Screws/N-5yc1vZc2b0",
+            "browseUrl": null,
+            "creativeIconUrl": null,
+            "deselectUrl": null,
+            "dimensionName": "Category",
+            "refinementKey": null,
+            "__typename": "BreadCrumb"
+          },
+          {
+            "label": "Deck Screws",
+            "url": "/b/Hardware-Fasteners-Screws-Deck-Screws/N-5yc1vZc9n0",
+            "browseUrl": null,
+            "creativeIconUrl": null,
+            "deselectUrl": null,
+            "dimensionName": "Category",
+            "refinementKey": null,
+            "__typename": "BreadCrumb"
+          },
+          {
+            "label": "Wood Deck Screws",
+            "url": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/N-5yc1vZ2fkpe61",
+            "browseUrl": null,
+            "creativeIconUrl": null,
+            "deselectUrl": null,
+            "dimensionName": "Category",
+            "refinementKey": null,
+            "__typename": "BreadCrumb"
+          }
+        ],
+        "brandLinkUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/DECKMATE/N-5yc1vZ2fkpe61Zrkz",
+        "__typename": "Taxonomy"
+      },
+      "sizeAndFitDetail": {
+        "attributeGroups": [],
+        "__typename": "SizeAndFitDetail"
+      },
+      "subscription": null,
+      "keyProductFeatures": {
+        "keyProductFeaturesItems": [
+          {
+            "features": [
+              {
+                "name": "Screw Length",
+                "refinementId": "4294425640",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/2-in/N-5yc1vZ2fkpe61Z1z0sg14",
+                "value": "2 in",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Head Style",
+                "refinementId": "4295189272",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/Flat-Head/N-5yc1vZ2fkpe61Z1z18t94",
+                "value": "Flat Head",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Drive Style",
+                "refinementId": "4296094695",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/Torx/N-5yc1vZ2fkpe61Z1z1s7vr",
+                "value": "Torx",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Fastener Material",
+                "refinementId": "4296388153",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/Carbon-Steel/N-5yc1vZ2fkpe61Z1z1yibd",
+                "value": "Carbon Steel",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Fastener Type",
+                "refinementId": "4296386673",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/Wood-Deck-Screws/N-5yc1vZ2fkpe61Z1z1yh69",
+                "value": "Wood Deck Screws",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Size",
+                "refinementId": "4294425646",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/9/N-5yc1vZ2fkpe61Z1z0sg1a",
+                "value": "#9",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Thread Style",
+                "refinementId": "4296416955",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/Coarse-Thread/N-5yc1vZ2fkpe61Z1z1z4jf",
+                "value": "Coarse Thread",
+                "__typename": "KeyProductFeaturesFeature"
+              },
+              {
+                "name": "Measurement System",
+                "refinementId": "4296429719",
+                "refinementUrl": "/b/Hardware-Fasteners-Screws-Deck-Screws-Wood-Deck-Screws/Inches/N-5yc1vZ2fkpe61Z1z1zedz",
+                "value": "Inches",
+                "__typename": "KeyProductFeaturesFeature"
+              }
+            ],
+            "__typename": "KeyProductFeaturesItem"
+          }
+        ],
+        "__typename": "KeyProductFeatures"
+      },
+      "seoDescription": "Seal the opening of any glass bottle or complete your diy projects with the help of this durable DECKMATE #20 Star FlatHead Wood Deck Screws. Comes in natural finish.",
+      "dataSource": "catalog",
+      "__typename": "BaseProduct"
+    }
+  }
+}
